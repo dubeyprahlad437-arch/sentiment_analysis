@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/aclImdb/
+data/*.tar.gz
+models/*.joblib
+reports/*.csv
+reports/*.png
+.DS_Store
